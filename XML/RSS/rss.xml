@@ -1,0 +1,40 @@
+<rss version="2.0">
+    <channel>
+        <!-- Prólogo -->
+        <title>RSS José Francisco</title>
+        <link>https://github.com/pajijoaliesma</link>
+        <description> Canal de noticias sobre tu temática </description>
+        <category>categoria1/categoria2/categoria3</category>
+        <copyright>1 ASIR</copyright>
+        <image>
+            <url>https://github.com/pajijoaliesma</url>
+            <title>RSS José Francisco</title>
+            <link>https://github.com/pajijoaliesma</link>
+            <width>30</width>
+            <height>30</height>
+        </image>
+        <language>es-es</language>
+        <lastBuildDate>Mon, 30 Nov 2026 17:14:00 +0100</lastBuildDate>
+        <webMaster>tuwebmaster@ejemplo.com</webMaster>
+        <!-- Noticias del canal -->
+        <item>
+            <title>INCIBE</title>
+            <description>En este artículo encontrará información sobre el tema Ciberseguridad</description>
+            <link>https://www.incibe.es/incibe/tags/ciberseguridad</link>
+            <author>tucorreo@ejemplo.com</author>
+            <category>Ciberseguridad</category>
+            <enclosure url="https://youtu.be/VupykmeN-xM"
+                       type="video"
+                       length="32572719" />
+            <pubDate>Mon, 30 Nov 2026 17:14:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Revista Ciberseguridad</title>
+            <description>En este artículo encontrará información sobre el tema 2</description>
+            <link>https://www.revistaciberseguridad.com</link>
+            <author>tucorreo@ejemplo.com</author>
+            <category>categoria-noticia-2</category>
+            <pubDate>Mon, 30 Nov 2026 17:14:00 +0100</pubDate>
+        </item>
+    </channel>
+</rss>

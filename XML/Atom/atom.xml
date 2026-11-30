@@ -1,0 +1,58 @@
+<feed xmlns="http://www.w3.org/2005/Atom"
+      xml:lang="es"
+      xml:base="https://github.com/pajijoaliesma">
+    <id>https://github.com/pajijoaliesma</id>
+    <title>Atom José Francisco</title>
+    <updated>2026-11-30T16:55:00+01:00</updated>
+    <link rel="alternate"
+          href="https://github.com/pajijoaliesma" />
+    <author>
+        <name>José Francisco Parja Jiménez</name>
+        <email>pajijo_aliesma@iesmedinaazahara.es</email>
+    </author>
+    <category term="Informática" />
+    <contributor>
+        <name>Nombre del Colaborador</name>
+        <email>colaborador@ejemplo.com</email>
+        <uri>https://www.linkedin.com/in/colaborador</uri>
+    </contributor>
+    <logo>../../IMG/logo.png</logo>
+    <entry>
+        <id>https://www.revistaciberseguridad.com/</id>
+        <title>Revista Ciberseguridad</title>
+        <update>2026-11-30T16:55:00+01:00</update>
+        <author>
+            <name>José Francisco Parja Jiménez</name>
+            <email>pajijo_aliesma@iesmedinaazahara.es</email>
+        </author>
+        <summary>En este artículo cutre encontraras información sobre Ciberseguridad</summary>
+        <link rel="alternate"
+              href="https://www.revistaciberseguridad.com/" />
+    </entry>
+
+    <entry>
+        <id>https://www.inesem.es/revistadigital/informatica-y-tics/</id>
+        <title>INESEM</title>
+        <update>2026-11-30T16:55:00+01:00</update>
+        <author>
+            <name>José Francisco Parja Jiménez</name>
+            <email>pajijo_aliesma@iesmedinaazahara.es</email>
+        </author>
+        <summary>En este artículo cutre encontraras información sobre Informática</summary>
+        <link rel="alternate"
+              href="https://www.inesem.es/revistadigital/informatica-y-tics/" />
+    </entry>
+
+    <entry>
+        <id>https://www.incibe.es/incibe/tags/ciberseguridad</id>
+        <title>Web INCIBE</title>
+        <update>2026-11-30T16:55:00+01:00</update>
+        <author>
+            <name>José Francisco Parja Jiménez</name>
+            <email>pajijo_aliesma@iesmedinaazahara.es</email>
+        </author>
+        <summary>En este artículo cutre encontraras información sobre Ciberseguridad</summary>
+        <link rel="alternate"
+              href="https://www.incibe.es/incibe/tags/ciberseguridad" />
+    </entry>
+</feed>
