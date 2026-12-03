@@ -1,37 +1,35 @@
 :root {
     --azul-principal: #074167;
-    /* Azul */
     --azul-oscuro: #143548;
-    /* Azul oscuro */
     --crema: #ffebd9;
-    /* Crema */
     --marron-hover: #CCB299;
-    /* Marrón*/
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
 }
 
 body {
     font-family: "Montserrat", sans-serif;
+    font-size: 16px;
     margin: 0;
     background-color: var(--crema);
     color: var(--azul-oscuro);
 }
 
-.montserrat {
-    font-family: "Montserrat", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 300;
-    font-style: normal;
-}
-
-
-/*(HEADER)-----------------------------------------------------------------------------------------------------------------------------------------------------------*/
-
+/* Cabecera */
 header {
-    display: grid;
-    grid-template-columns: auto auto auto;
+    display: flex;
+    justify-content: space-between;
     align-items: center;
     background-color: var(--azul-oscuro);
-    padding: 1% 3%;
+    padding: 12px 3%;
 }
 
 .logo {
@@ -42,13 +40,13 @@ header {
 
 .logo p {
     color: var(--crema);
+    font-size: 18px;
     font-weight: bold;
     margin: 0;
 }
 
 .menu {
     list-style: none;
-    color: var(--crema);
     display: flex;
     justify-content: center;
     margin: 0;
@@ -56,15 +54,14 @@ header {
 }
 
 .menu li {
-    margin: 0 15px;
+    margin: 0 12px;
 }
 
 .menu a {
     text-decoration: none;
     color: var(--crema);
-    font-weight: bolder;
-    cursor: pointer;
-    transition: color 0.25s linear;
+    font-size: 15px;
+    font-weight: bold;
 }
 
 .menu a:hover {
@@ -74,14 +71,13 @@ header {
 .buscador {
     display: flex;
     align-items: center;
-    justify-content: flex-end;
-    gap: 5px;
-    color: var(--crema);
+    gap: 6px;
 }
 
 .buscador input {
     height: 30px;
-    width: 120px;
+    width: 140px;
+    font-size: 14px;
     border-radius: 5px;
     border: 1px solid var(--marron-hover);
     background-color: var(--crema);
@@ -89,45 +85,38 @@ header {
     padding: 0 8px;
 }
 
-/* Clase en común optimizada para los botones de iconos del header */
 .boton-icono {
     color: var(--crema);
     cursor: pointer;
     background-color: var(--azul-oscuro);
     border: 1px solid var(--marron-hover);
     border-radius: 4px;
-    text-align: center;
-    height: 32px;
+    height: 30px;
     width: 32px;
-    transition: background-color 0.2s;
+    font-size: 14px;
 }
 
 .boton-icono:hover {
     background-color: var(--azul-principal);
 }
 
-/*(/HEADER)-----------------------------------------------------------------------------------------------------------------------------------------------------------*/
-
-
-/*(MAIN Y TRES COLUMNAS)----------------------------------------------------------------------------------------------------------------------------------------------*/
-
+/* Contenido principal */
 main {
     background-color: var(--crema);
-    padding: 40px 0;
+    padding: 30px 0;
 }
 
-/* Contenedor principal de 3 columnas (lateral pequeño - centro grande - lateral pequeño) */
 .cuadricula-principal {
     display: grid;
-    grid-template-columns: 1fr 2.5fr 1fr;
-    gap: 30px;
-    padding: 0 5%;
+    grid-template-columns: 20% 60% 20%;
+    width: 92%;
+    margin: 0 auto;
+    gap: 15px;
 }
 
-/* Estilos para las columnas laterales */
 .columna-lateral {
     background-color: white;
-    padding: 20px;
+    padding: 18px;
     border-radius: 8px;
     border: 1px solid var(--marron-hover);
     height: fit-content;
@@ -153,32 +142,31 @@ main {
     color: var(--marron-hover);
 }
 
-/* Columna central (más grande) */
 .columna-central {
     background-color: white;
-    padding: 30px;
+    padding: 25px;
     border-radius: 8px;
     border: 1px solid var(--marron-hover);
 }
 
-/* Contenedor de presentación (Hero) */
+/* Portada / hero */
 .contenedor-cta {
     text-align: left;
-    padding-bottom: 20px;
+    padding-bottom: 15px;
 }
 
 .contenedor-cta h1 {
-    font-size: 40px;
+    font-size: 36px;
     margin-top: 0;
-    margin-bottom: 15px;
-    text-shadow: var(--marron-hover) 4px 2px 4px;
+    margin-bottom: 12px;
+    text-shadow: 2px 2px 3px var(--marron-hover);
     color: var(--azul-principal);
 }
 
 .contenedor-cta p {
     font-size: 16px;
     line-height: 1.5;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
     color: var(--azul-oscuro);
 }
 
@@ -186,11 +174,11 @@ main {
     display: inline-block;
     background-color: var(--azul-principal);
     color: var(--crema);
-    padding: 10px 20px;
+    font-size: 15px;
+    padding: 10px 18px;
     border-radius: 5px;
     text-decoration: none;
     font-weight: bold;
-    transition: background-color 0.3s;
 }
 
 .boton-principal:hover {
@@ -198,26 +186,26 @@ main {
     color: var(--marron-hover);
 }
 
-/* Secciones de contenido dentro de la columna central */
+/* Secciones */
 .seccion-contenido {
-    padding-top: 30px;
-    margin-top: 30px;
+    padding-top: 25px;
+    margin-top: 25px;
     border-top: 1px solid var(--crema);
 }
 
 .seccion-contenido h2 {
-    font-size: 28px;
+    font-size: 26px;
     color: var(--azul-principal);
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
 .seccion-contenido p {
     font-size: 15px;
-    line-height: 1.6;
+    line-height: 1.5;
     color: var(--azul-oscuro);
 }
 
-/* Estilos del Mini-CV y Habilidades */
+/* Mini-CV y habilidades */
 .elemento-cv h4 {
     margin: 0;
     color: var(--azul-principal);
@@ -228,28 +216,38 @@ main {
     color: #666;
     display: block;
     margin: 5px 0 10px 0;
+    font-size: 13px;
 }
 
 .lista-habilidades {
     list-style: none;
     padding: 0;
-    margin-top: 15px;
+    margin-top: 12px;
 }
 
 .lista-habilidades li {
     background-color: var(--crema);
     color: var(--azul-oscuro);
+    font-size: 14px;
     padding: 8px 12px;
     margin-bottom: 8px;
     border-radius: 4px;
-    font-weight: 500;
+    font-weight: bolder;
+}
+
+.columna-lateral p{
+    font-size: 15px;
+    line-height: 1.5;
+    margin-top: 10px;
+    margin-bottom: 18px;
+    color: var(--azul-oscuro);
 }
 
 .suscripcion-feeds {
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    margin-top: 15px;
+    gap: 8px;
+    margin-top: 12px;
 }
 
 .enlace-feed {
@@ -262,8 +260,7 @@ main {
     text-decoration: none;
     border-radius: 5px;
     font-size: 14px;
-    font-weight: 600;
-    transition: background-color 0.2s, color 0.2s;
+    font-weight: bold;
 }
 
 .enlace-feed:hover {
@@ -274,43 +271,37 @@ main {
 .enlace-feed img {
     width: 24px;
     height: 24px;
-    object-fit: contain;
 }
 
-/*(/MAIN)-------------------------------------------------------------------------------------------------------------------------------------------------------------*/
-
-
-/*(FOOTER)------------------------------------------------------------------------------------------------------------------------------------------------------------*/
-
+/* Pie de pagina */
 footer {
-    display: grid;
     background-color: var(--azul-oscuro);
+    padding-bottom: 25px;
 }
 
 .footer-copia {
     background-color: var(--azul-principal);
     color: var(--crema);
     text-align: center;
-    padding-top: 20px;
-    padding-bottom: 20px;
+    padding: 18px 10px;
 }
 
 .footer-copia h3 {
-    font-size: 25px;
+    font-size: 22px;
     margin: 0;
     color: var(--crema);
-    font-weight: bolder;
 }
 
 .footer-copia small {
-    font-size: 15px;
+    font-size: 14px;
 }
 
 .footer-menu {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    margin: 4% 15%;
-    gap: 20px;
+    grid-template-columns: 25% 25% 25% 25%;
+    width: 75%;
+    margin: 30px auto;
+    gap: 15px;
 }
 
 .footer-menu div {
@@ -320,8 +311,7 @@ footer {
 
 .footer-menu h3 {
     color: var(--crema);
-    font-weight: bolder;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
     font-size: 16px;
 }
 
@@ -330,12 +320,8 @@ footer {
     text-decoration: none;
     color: var(--crema);
     font-size: 14px;
-    transition: color 0.2s;
 }
 
 .footer-menu a:hover {
     color: var(--marron-hover);
 }
-
-
-/*(/FOOTER)-----------------------------------------------------------------------------------------------------------------------------------------------------------*/
